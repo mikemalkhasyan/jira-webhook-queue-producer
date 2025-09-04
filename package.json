@@ -1,0 +1,17 @@
+{
+  "name": "jira-webhook-queue-producer",
+  "version": "1.0.0",
+  "scripts": {
+    "format": "prettier --write '**/*.{js,ts,json,md}'",
+    "format:check": "prettier --check '**/*.{js,ts,json,md}'"
+  },
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.288.0",
+    "uuid": "^11.1.0"
+  },
+  "prettier": {
+    "singleQuote": true,
+    "trailingComma": "all",
+    "tabWidth": 2
+  }
+}
